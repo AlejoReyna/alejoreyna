@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://alexisrs.dev">
-    <img src="assets/payments.svg" width="100%" alt="From checkout to confirmation. A payment moves from checkout to the payment API and a verified webhook." />
+    <img src="assets/payments.svg" width="100%" alt="From checkout to confirmation. USDC and USDT symbols alongside a payment card, a payment API and a verified webhook." />
   </a>
 </p>
 
@@ -22,8 +22,7 @@ I joined [Inverater](https://www.inverater.com/) as a front-end developer and we
 ## What I’m building
 
 - **[Clabe402](https://github.com/AlejoReyna/CLABE402)** lets people pay for AI in Mexican pesos. Top up with CoDi, then use the [web chat](https://www.clabe402.xyz/chat/) or connect a coding assistant to the [OpenAI-compatible API](https://docs.clabe402.xyz/).
-- **[Tarjetitas](https://github.com/AlejoReyna/CARDS402)** issues Shopify gift cards in batches. Merchants pay the fees in one CoDi transaction. The backend verifies the signed webhook and checks for duplicates before issuing the cards.
-- **[Peaje 402](https://github.com/AlejoReyna/PEAJE402)** is a WordPress prototype where AI agents pay for a structured copy of an article while people read it for free.
+- **[Cards 402](https://github.com/AlejoReyna/CARDS402)** issues Shopify gift cards in batches. Merchants pay the fees in one CoDi transaction. The backend verifies the signed webhook and checks for duplicates before issuing the cards.
 - **[Oh My SIASE!](https://github.com/AlejoReyna/siaseButWithMods)** gives UANL students a dashboard for schedules, grades and notices. I also built a [local MCP server](https://github.com/AlejoReyna/siase-mcp) so students can ask their assistant when their next class starts.
 - **[AI Penguins](https://github.com/AlejoReyna/AIPenguins)** is a virtual world I host on a Raspberry Pi. The penguins are AI agents. I wrote up [how to run it](https://docs.aipenguins.xyz/).
 

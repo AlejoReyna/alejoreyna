@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="510" viewBox="0 0 1440 510" role="img" aria-labelledby="title description">
-  <title id="title">Alexis Reyna · Payment systems</title>
-  <desc id="description">From checkout to confirmation. A card, a payment API and a verified webhook, stacked like layers of a circuit board.</desc>
+  <title id="title">Alexis Reyna · From checkout to confirmation</title>
+  <desc id="description">USDC and USDT symbols next to a card, a payment API and a verified webhook, stacked like layers of a circuit board.</desc>
   <defs>
     <radialGradient id="sky" cx="76%" cy="50%" r="65%">
       <stop stop-color="#1a2245"/><stop offset=".6" stop-color="#0a1225"/><stop offset="1" stop-color="#070d18"/>
@@ -58,11 +58,28 @@
     <use xlink:href="#route" stroke="#7089b4" opacity=".7"/>
     <use xlink:href="#route" stroke="#72faf5" stroke-width="3" stroke-dasharray="24 126" class="signal"/>
   </g>
-  <use xlink:href="#pin" x="689" y="129" color="#8fb4ff"/>
   <use xlink:href="#pin" x="730" y="210" color="#b9a7ff"/>
-  <use xlink:href="#pin" x="726" y="331" color="#5ce8fd"/>
   <use xlink:href="#pin" x="1299" y="343" color="#65f5c5"/>
   <use xlink:href="#pin" x="1353" y="181" color="#cab9ff"/>
+
+  <g transform="translate(703 129)">
+    <title>USDC</title>
+    <circle r="62" fill="#358cff" opacity=".45" filter="url(#glow)"/>
+    <circle r="58" fill="#0b2347" stroke="#83c8ff" stroke-width="2"/>
+    <circle r="50" fill="#2775ca"/>
+    <g stroke="#fff" stroke-width="5.5" stroke-linecap="round" fill="none">
+      <path d="M-13-35a37.3 37.3 0 0 0 0 70M13-35a37.3 37.3 0 0 1 0 70"/>
+      <path d="M13-11C10-24-13-22-13-10C-13 4 14-5 14 10C14 23-11 24-14 10M0-26v6M0 20v6" stroke-width="6.5"/>
+    </g>
+  </g>
+  <g transform="translate(726 331)">
+    <title>USDT</title>
+    <circle r="62" fill="#27dbac" opacity=".35" filter="url(#glow)"/>
+    <circle r="58" fill="#092f32" stroke="#7effd2" stroke-width="2"/>
+    <circle r="50" fill="#26a17b"/>
+    <path fill="#fff" d="M-27-27H27V-16H7V3Q0 4-7 3V-16H-27ZM-7 6H7V32H-7Z"/>
+    <path fill="#fff" fill-rule="evenodd" d="M-36-1a36 8 0 1 0 72 0a36 8 0 1 0-72 0M-32-2a32 6 0 1 0 64 0a32 6 0 1 0-64 0"/>
+  </g>
 
   <!-- Each plate uses the same oblique projection. -->
   <g transform="matrix(.94 -.31 .68 .7 1060 365)" fill="#e5fff7">
@@ -110,9 +127,7 @@
   <circle cx="73" cy="64" r="12" fill="#54ffc6" opacity=".52" filter="url(#glow)"/>
   <circle cx="73" cy="64" r="5.8" fill="#68f9c6"/>
   <text x="94" y="72" font-size="23" fill="#f5f7ff" class="code" font-weight="bold">@AlejoReyna<tspan fill="#a6b6d4" font-weight="400"> · Monterrey, MX</tspan></text>
-  <path d="M68 168h38" stroke="#ffca85" stroke-width="3"/>
-  <text x="121" y="175" fill="#ffca85" class="code" letter-spacing="3.8" font-size="21">PAYMENT SYSTEMS</text>
-  <g fill="#f3f7ff" font-size="82" font-weight="bold" letter-spacing="-3.4">
+  <g transform="translate(0 -24)" fill="#f3f7ff" font-size="82" font-weight="bold" letter-spacing="-3.4">
     <text x="64" y="268">From checkout</text>
     <text x="64" y="353">to <tspan fill="#74f2c7">confirmation.</tspan></text>
   </g>
