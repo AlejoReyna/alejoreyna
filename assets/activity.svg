@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="265" viewBox="0 0 900 265" role="img" aria-labelledby="title desc">
+  <title id="title">518 contributions · Nov 20 – Dec 19, 2026</title>
+  <desc id="desc">20 active days. Peak · 70 on Dec 14.</desc>
+  <style>
+    text { font: 16px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; fill:#bac9e5 }
+    .total { font-size:26px; font-weight:700; fill:#f3f7ff }
+    .peak { font-size:19px; font-weight:600; fill:#74f2c7 }
+  </style>
+  <rect width="900" height="265" rx="12" fill="#0a1225"/>
+  <text class="total" x="32" y="42">518 contributions</text>
+  <text x="32" y="69">Nov 20 – Dec 19, 2026</text>
+  <text class="peak" x="868" y="42" text-anchor="end">Peak · 70 on Dec 14</text>
+  <text x="868" y="69" text-anchor="end">20 active days</text>
+  <path d="M30 101H870M30 155H870M30 209H870" stroke="#233351"/>
+  <rect x="34" y="200" width="20" height="9" rx="3" fill="#8baaff"><title>2026-11-20: 6</title></rect>
+  <rect x="62" y="204" width="20" height="5" rx="3" fill="#8baaff"><title>2026-11-21: 3</title></rect>
+  <rect x="90" y="192" width="20" height="17" rx="3" fill="#8baaff"><title>2026-11-22: 11</title></rect>
+  <rect x="146" y="206" width="20" height="3" rx="3" fill="#8baaff"><title>2026-11-24: 2</title></rect>
+  <rect x="314" y="204" width="20" height="5" rx="3" fill="#8baaff"><title>2026-11-30: 3</title></rect>
+  <rect x="426" y="207" width="20" height="2" rx="3" fill="#8baaff"><title>2026-12-04: 1</title></rect>
+  <rect x="454" y="170" width="20" height="39" rx="3" fill="#8baaff"><title>2026-12-05: 25</title></rect>
+  <rect x="482" y="138" width="20" height="71" rx="3" fill="#8baaff"><title>2026-12-06: 46</title></rect>
+  <rect x="510" y="172" width="20" height="37" rx="3" fill="#8baaff"><title>2026-12-07: 24</title></rect>
+  <rect x="538" y="163" width="20" height="46" rx="3" fill="#8baaff"><title>2026-12-08: 30</title></rect>
+  <rect x="566" y="152" width="20" height="57" rx="3" fill="#8baaff"><title>2026-12-09: 37</title></rect>
+  <rect x="594" y="166" width="20" height="43" rx="3" fill="#8baaff"><title>2026-12-10: 28</title></rect>
+  <rect x="622" y="103" width="20" height="106" rx="3" fill="#8baaff"><title>2026-12-11: 69</title></rect>
+  <rect x="650" y="166" width="20" height="43" rx="3" fill="#8baaff"><title>2026-12-12: 28</title></rect>
+  <rect x="678" y="192" width="20" height="17" rx="3" fill="#8baaff"><title>2026-12-13: 11</title></rect>
+  <rect x="706" y="101" width="20" height="108" rx="3" fill="#74f2c7"><title>2026-12-14: 70</title></rect>
+  <rect x="734" y="103" width="20" height="106" rx="3" fill="#8baaff"><title>2026-12-15: 69</title></rect>
+  <rect x="762" y="164" width="20" height="45" rx="3" fill="#8baaff"><title>2026-12-16: 29</title></rect>
+  <rect x="790" y="181" width="20" height="28" rx="3" fill="#8baaff"><title>2026-12-17: 18</title></rect>
+  <rect x="818" y="197" width="20" height="12" rx="3" fill="#8baaff"><title>2026-12-18: 8</title></rect>
+  <text x="44" y="240" text-anchor="middle">Nov 20</text>
+  <text x="212" y="240" text-anchor="middle">Nov 26</text>
+  <text x="380" y="240" text-anchor="middle">Dec 2</text>
+  <text x="548" y="240" text-anchor="middle">Dec 8</text>
+  <text x="716" y="240" text-anchor="middle">Dec 14</text>
+  <text x="856" y="240" text-anchor="middle">Dec 19</text>
+</svg>

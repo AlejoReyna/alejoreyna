@@ -1,12 +1,26 @@
-# Terminal profile README setup
+# Profile README
 
-## 1. Add your data
+Edit the profile text and links in `README.md` and the payment illustration in
+`assets/payments.svg`. The original ASCII banner remains in `assets/banner.svg`.
+
+The existing daily workflow refreshes `assets/activity.svg` from the GitHub
+contribution calendar for `github_username` in `profile.json`. To refresh the
+last 30 days locally, run `python3 generate_activity.py` with Python 3.9 or
+later and an authenticated GitHub CLI (`gh`). The workflow uses its built-in
+GitHub token.
+
+## Optional terminal cards
+
+The instructions below apply to the separate terminal cards. They are still
+generated daily and can be used in place of the payment illustration.
+
+### 1. Add your data
 
 Edit `profile.json`. Replace `YOUR_GITHUB_USERNAME` and every example value. Use a valid IANA timezone such as `America/Monterrey`, `Europe/London`, or `Asia/Kolkata`.
 
 The supported item colors are `value`, `accent`, `warning`, and `muted`. Keep the right-hand text compact; long values wrap automatically.
 
-## 2. Create your portrait
+### 2. Create your portrait
 
 Use a well-lit, front-facing photo with your head and upper torso visible. A plain background helps, but the converter removes the background automatically.
 
@@ -32,15 +46,15 @@ python photo_to_ascii.py /absolute/path/to/photo.jpg --columns 92 --bust .68 --d
 
 The portrait dependencies are only used on your computer. The daily GitHub workflow needs no Python packages.
 
-## 3. Preview locally
+### 3. Preview locally
 
 ```bash
 python generate_profile.py
 ```
 
-Open `profile-dark.svg` and `profile-light.svg` in a browser. If the right column reaches the footer, shorten some text or remove an item.
+Open `profile-dark-cat.svg` and `profile-light-cat.svg` in a browser. If the right column reaches the footer, shorten some text or remove an item.
 
-## 4. Publish on your GitHub profile
+### 4. Publish on your GitHub profile
 
 1. Create a **public** repository whose name exactly matches your GitHub username.
 2. Copy every file and the `.github` folder from this kit into that repository.

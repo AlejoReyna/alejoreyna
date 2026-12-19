@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="510" viewBox="0 0 1440 510" role="img" aria-labelledby="title description">
+  <title id="title">Alexis Reyna · Payment systems</title>
+  <desc id="description">From checkout to confirmation. A card, a payment API and a verified webhook, stacked like layers of a circuit board.</desc>
+  <defs>
+    <radialGradient id="sky" cx="76%" cy="50%" r="65%">
+      <stop stop-color="#1a2245"/><stop offset=".6" stop-color="#0a1225"/><stop offset="1" stop-color="#070d18"/>
+    </radialGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#5787ff" stop-opacity=".36"/><stop offset="1" stop-color="#706fff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="blue" x2="1" y2="1">
+      <stop stop-color="#233a77"/><stop offset=".45" stop-color="#16254c"/><stop offset="1" stop-color="#111738"/>
+    </linearGradient>
+    <linearGradient id="violet" x2="1" y2="1">
+      <stop stop-color="#513e86"/><stop offset=".55" stop-color="#242042"/><stop offset="1" stop-color="#35265d"/>
+    </linearGradient>
+    <linearGradient id="mint" x2=".9" y2="1">
+      <stop stop-color="#186261"/><stop offset=".65" stop-color="#0f2638"/><stop offset="1" stop-color="#124544"/>
+    </linearGradient>
+    <linearGradient id="foil" x1="0" y1=".1" x2="1" y2=".8">
+      <stop stop-color="#ffd28e"/><stop offset=".52" stop-color="#fff2bd"/><stop offset="1" stop-color="#edac5e"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#91b6ef" opacity=".16"/>
+    </pattern>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse" patternTransform="matrix(.94 -.31 .68 .7 0 0)">
+      <path d="M0 48V0H48" stroke="#7fa1fa" opacity=".18" fill="none"/>
+    </pattern>
+    <filter id="glow" x="-100%" width="300%" y="-100%" height="300%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+    <path id="plate" d="M-184-84 H184 Q205-84 205-63 V63 Q205 84 184 84 H-184 Q-205 84-205 63 V-63 Q-205-84-184-84Z"/>
+    <clipPath id="card"><use xlink:href="#plate"/></clipPath>
+    <path id="route" d="M689 129l68 70 125-41m-156 173 47 49 183-60m287-239 122-40 89 92m-199 80 98-32 116 120m-267 74 97-32 99 102 89-29"/>
+    <g id="pin">
+      <circle r="13" filter="url(#glow)" fill="currentColor" opacity=".58"/>
+      <circle r="6" fill="#0c1123" stroke="currentColor" stroke-width="3"/>
+    </g>
+    <style>
+      text{font-family:'Helvetica Neue',Arial,sans-serif}
+      .code{font-family:Menlo,'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+      .label{font-weight:700;font-size:32px;letter-spacing:-.6px}
+      @media (prefers-reduced-motion:no-preference) {
+        .signal{animation:flow 6s linear infinite}
+        @keyframes flow{to{stroke-dashoffset:-300}}
+      }
+    </style>
+  </defs>
+
+  <rect width="1440" height="510" fill="url(#sky)"/>
+  <rect width="1440" height="510" fill="url(#dots)"/>
+  <ellipse cx="1100" cy="190" rx="560" ry="340" fill="url(#aura)"/>
+  <path d="M570 170 1085 0H1440V510H900Z" fill="url(#grid)"/>
+
+  <!-- Traces carry a pulse through the three layers. -->
+  <g fill="none" stroke-width="2" stroke-linejoin="round">
+    <path stroke="#798fc9" opacity=".29" d="M600 0l151 155 518-171M629 514l198-65 70 72M707 518l182-60 53 55m160 0 346-114m-129-282 126-41M730 210l52 54 120-40m355 45 82-27 112 115M714 311l70-23 29 30 127-42"/>
+    <use xlink:href="#route" stroke="#7089b4" opacity=".7"/>
+    <use xlink:href="#route" stroke="#72faf5" stroke-width="3" stroke-dasharray="24 126" class="signal"/>
+  </g>
+  <use xlink:href="#pin" x="689" y="129" color="#8fb4ff"/>
+  <use xlink:href="#pin" x="730" y="210" color="#b9a7ff"/>
+  <use xlink:href="#pin" x="726" y="331" color="#5ce8fd"/>
+  <use xlink:href="#pin" x="1299" y="343" color="#65f5c5"/>
+  <use xlink:href="#pin" x="1353" y="181" color="#cab9ff"/>
+
+  <!-- Each plate uses the same oblique projection. -->
+  <g transform="matrix(.94 -.31 .68 .7 1060 365)" fill="#e5fff7">
+    <use xlink:href="#plate" fill="#41f9be" filter="url(#glow)" opacity=".48"/>
+    <use xlink:href="#plate" x="-8" y="11" fill="#0c2431" stroke="#318d84" stroke-width="2"/>
+    <use xlink:href="#plate" fill="url(#mint)" stroke="#70f3c7" stroke-width="3"/>
+    <path d="M-164 33l-14 13 14 13m29-26 14 13-14 13m-9-33-12 40" stroke="#73f8d0" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <text x="-102" y="57" class="label">Webhook</text>
+    <text x="52" y="56" class="code" fill="#88ffda" font-size="22" font-weight="bold">200 OK</text>
+  </g>
+  <g transform="matrix(.94 -.31 .68 .7 1060 254)" fill="#f5edff">
+    <use xlink:href="#plate" fill="#9576fc" filter="url(#glow)" opacity=".5"/>
+    <use xlink:href="#plate" x="-8" y="11" fill="#1b1736" stroke="#7a5ccf" stroke-width="2"/>
+    <use xlink:href="#plate" fill="url(#violet)" stroke="#bc9aff" stroke-width="3"/>
+    <g fill="none" stroke="#d6c1ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m-174 39 22-14 22 14h-44zm0 24h44m-38-18v11m16-11v11m16-11v11"/>
+    </g>
+    <text x="-102" y="57" class="label">Payment API</text>
+    <g fill="#c3acff"><circle cx="131" cy="45" r="5"/><circle cx="151" cy="45" r="5"/><circle cx="171" cy="45" r="5"/></g>
+  </g>
+  <g transform="matrix(.94 -.31 .68 .7 1060 143)" fill="#f5f9ff">
+    <use xlink:href="#plate" fill="#55baff" filter="url(#glow)" opacity=".7"/>
+    <use xlink:href="#plate" x="-8" y="11" fill="#122143" stroke="#548dea" stroke-width="2"/>
+    <use xlink:href="#plate" fill="url(#blue)" stroke="#83c8ff" stroke-width="3"/>
+    <g clip-path="url(#card)" stroke="#839dff" fill="none" stroke-width="1.6" opacity=".46">
+      <circle cx="228" cy="56" r="88"/><circle cx="228" cy="56" r="98"/><circle cx="228" cy="56" r="108"/>
+      <circle cx="228" cy="56" r="118"/><circle cx="228" cy="56" r="128"/><circle cx="228" cy="56" r="138"/>
+      <circle cx="228" cy="56" r="148"/><circle cx="228" cy="56" r="158"/><circle cx="228" cy="56" r="168"/>
+    </g>
+    <g transform="translate(-174 -55)" stroke="#ac783e" stroke-width="1.8">
+      <rect width="62" height="46" rx="9" fill="url(#foil)"/>
+      <path d="M0 15h18l8-6V0M0 31h18l8 6v9m10 0v-9l8-6h18m0-16H44L36 9V0M18 15v16m26-16v16" fill="none"/>
+    </g>
+    <path d="M-95-39q5 7 0 14m9-21q11 14 0 28m9-35q17 21 0 42" stroke="#c1e5ff" fill="none" stroke-linecap="round" stroke-width="3.6"/>
+    <text x="-174" y="53" class="label" style="font-size:36px">Checkout</text>
+    <text x="174" y="53" class="code" font-size="22" text-anchor="end" fill="#bce2ff">•••• 0402</text>
+  </g>
+  <g transform="translate(1337 330)">
+    <circle r="53" fill="#45eec0" opacity=".35" filter="url(#glow)"/>
+    <circle r="48" fill="#082a2c" stroke="#7effd2" stroke-width="2"/>
+    <circle r="40" fill="#69f4c3"/>
+    <path d="M-19-1l13 13 25-26" fill="none" stroke="#092d30" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <circle cx="73" cy="64" r="12" fill="#54ffc6" opacity=".52" filter="url(#glow)"/>
+  <circle cx="73" cy="64" r="5.8" fill="#68f9c6"/>
+  <text x="94" y="72" font-size="23" fill="#f5f7ff" class="code" font-weight="bold">@AlejoReyna<tspan fill="#a6b6d4" font-weight="400"> · Monterrey, MX</tspan></text>
+  <path d="M68 168h38" stroke="#ffca85" stroke-width="3"/>
+  <text x="121" y="175" fill="#ffca85" class="code" letter-spacing="3.8" font-size="21">PAYMENT SYSTEMS</text>
+  <g fill="#f3f7ff" font-size="82" font-weight="bold" letter-spacing="-3.4">
+    <text x="64" y="268">From checkout</text>
+    <text x="64" y="353">to <tspan fill="#74f2c7">confirmation.</tspan></text>
+  </g>
+  <path d="M69 425l10 10-10 10m15 0h13" stroke="#74f2c7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="114" y="444" fill="#cedbf7" class="code" font-size="25">alexisrs.dev</text>
+</svg>
