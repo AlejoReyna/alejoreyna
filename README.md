@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://alexisrs.dev">
-    <img src="assets/payments.svg" width="100%" alt="AI agents, cloud and payments. USDC and USDT symbols alongside a payment card, a payment API and a verified webhook." />
+    <img src="assets/payments-night-signals-coral.svg" width="100%" alt="AI agents, cloud and payments. USDC and USDT symbols alongside a payment card, a payment API, a webhook and an MXNB coin." />
   </a>
 </p>
 
