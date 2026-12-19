@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="510" viewBox="0 0 1440 510" role="img" aria-labelledby="title description">
-  <title id="title">Alexis Reyna · From checkout to confirmation</title>
+  <title id="title">Alexis Reyna · AI agents, cloud and payments</title>
   <desc id="description">USDC and USDT symbols next to a card, a payment API and a verified webhook, stacked like layers of a circuit board.</desc>
   <defs>
     <radialGradient id="sky" cx="76%" cy="50%" r="65%">
@@ -127,9 +127,9 @@
   <circle cx="73" cy="64" r="12" fill="#54ffc6" opacity=".52" filter="url(#glow)"/>
   <circle cx="73" cy="64" r="5.8" fill="#68f9c6"/>
   <text x="94" y="72" font-size="23" fill="#f5f7ff" class="code" font-weight="bold">@AlejoReyna<tspan fill="#a6b6d4" font-weight="400"> · Monterrey, MX</tspan></text>
-  <g transform="translate(0 -24)" fill="#f3f7ff" font-size="82" font-weight="bold" letter-spacing="-3.4">
-    <text x="64" y="268">From checkout</text>
-    <text x="64" y="353">to <tspan fill="#74f2c7">confirmation.</tspan></text>
+  <g transform="translate(0 -24)" fill="#f3f7ff" font-size="78" font-weight="bold" letter-spacing="-3.4">
+    <text x="64" y="268">AI agents, cloud</text>
+    <text x="64" y="353">and <tspan fill="#74f2c7">payments.</tspan></text>
   </g>
   <path d="M69 425l10 10-10 10m15 0h13" stroke="#74f2c7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
   <text x="114" y="444" fill="#cedbf7" class="code" font-size="25">alexisrs.dev</text>
