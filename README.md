@@ -15,6 +15,7 @@
   <a href="https://alexisrs.dev"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-124A45?style=for-the-badge" /></a>
   <a href="https://www.linkedin.com/in/alexis-alberto-reyna-s%C3%A1nchez-6953102b4"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0969BD?style=for-the-badge" /></a>
   <a href="https://www.credly.com/badges/a58ebe0a-da77-4ffe-8499-3d46b84b2059"><img alt="AWS Certified AI Practitioner" src="https://img.shields.io/badge/AWS_Certified-AI_Practitioner-6B51BC?style=for-the-badge" /></a>
+  <a href="https://aws.amazon.com/certification/certified-cloud-practitioner/"><img alt="AWS Certified Cloud Practitioner" src="https://img.shields.io/badge/AWS_Certified-Cloud_Practitioner-FF9900?style=for-the-badge" /></a>
 </p>
 
 I build AI agents in Python and write TypeScript tools that connect assistants to real data. My projects range from a virtual world on a Raspberry Pi to an LLM API that runs on cloud GPUs and accepts payments in Mexican pesos.
