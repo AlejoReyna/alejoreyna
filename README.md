@@ -20,11 +20,17 @@
 
 I build AI agents in Python and write TypeScript tools that connect assistants to real data. My projects range from a virtual world on a Raspberry Pi to an LLM API that runs on cloud GPUs and accepts payments in Mexican pesos.
 
+<p align="center">
+  <a href="#how-i-build-and-evaluate-ai-agents"><img src="assets/apps/ai-projects.svg" width="110" alt="AI Projects" title="AI Penguins: LangGraph agents, RAG and LLM evals" /></a>
+  <a href="https://www.clabe402.xyz/"><img src="assets/apps/clabe402.svg" width="110" alt="Clabe402" title="Clabe402: an LLM API on cloud GPUs, paid in Mexican pesos" /></a>
+  <a href="https://www.cards402.xyz/"><img src="assets/apps/cards402.svg" width="110" alt="Cards 402" title="Cards 402: Shopify gift cards issued in batches, with an MCP server" /></a>
+</p>
+
 ## How I build and evaluate AI agents
 
 - **Agents and RAG** · In [AI Penguins](https://github.com/AlejoReyna/AIPenguins), I use LangGraph to decide when a character needs to look something up. If a player asks the barista what’s on the menu, [a LangChain retriever](https://github.com/AlejoReyna/AIPenguins/blob/main/docs/bots-rag.md) uses local multilingual embeddings to find the relevant passage before the LLM replies.
 - **LLM evals** · I built a [Python evaluation suite](https://github.com/AlejoReyna/AIPenguins/blob/main/evals/deepeval_rag.py) with DeepEval and G-Eval to test retrieval and answer quality separately. In one of [56 synthetic cases in Spanish](https://github.com/AlejoReyna/AIPenguins/blob/main/docs/bots-rag-eval.md), the barista quoted 30 coins for a free cappuccino when the right context never reached the model.
-- **SDKs and tool calling** · I built a [local server](https://github.com/AlejoReyna/siase-mcp) with the [MCP TypeScript SDK](https://github.com/AlejoReyna/siase-mcp/blob/main/src/server.ts). It gives assistants read-only access to schedules and grades through the [Oh My SIASE!](https://github.com/AlejoReyna/siaseButWithMods) browser extension, so UANL students can ask when their next class starts.
+- **MCP servers** · I’ve built three with the official MCP SDKs. [siase-mcp](https://github.com/AlejoReyna/siase-mcp) ([TypeScript](https://github.com/AlejoReyna/siase-mcp/blob/main/src/server.ts)) gives assistants read-only access to schedules and grades through the [Oh My SIASE!](https://github.com/AlejoReyna/siaseButWithMods) browser extension, so UANL students can ask when their next class starts. In [Cards 402](https://github.com/AlejoReyna/CARDS402) (Python), Claude or ChatGPT can design a gift card, check its contrast, quote a batch and charge it with CoDi. In [ArtisanalBrew](https://github.com/AlejoReyna/ArtisanalBrew) (TypeScript), AI agents search a coffee catalog and pay for tools with x402 and test USDC.
 
 ## Cloud infrastructure and payments
 
