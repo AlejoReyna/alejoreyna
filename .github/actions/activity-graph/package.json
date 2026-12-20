@@ -1,0 +1,14 @@
+{
+  "name": "org-activity-graph",
+  "version": "1.0.0",
+  "description": "GitHub Action that draws a seasonal, animated contribution graph for a GitHub profile or a whole organization.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Julio M Cruz",
+  "repository": "github:JulioMCruz/org-activity-graph",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "example": "node scripts/render-example.mjs"
+  }
+}

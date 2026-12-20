@@ -4,7 +4,7 @@
   </a>
 </p>
 
-<img align="left" src="assets/alexis.webp" width="240" alt="Illustration of Alexis holding a coffee mug and a laptop with stickers, facing right" />
+<img align="left" src="assets/alexis.webp" width="290" alt="Illustration of Alexis holding a coffee mug and a laptop with stickers, facing right" />
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.svg" /><img src="assets/name-light.svg" width="300" alt="Alexis Reyna" /></picture></p>
 <p align="center">
@@ -13,32 +13,43 @@
 </p>
 <p align="center">
   <a href="https://alexisrs.dev"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-124A45?style=for-the-badge" /></a>
-  <a href="https://www.linkedin.com/in/alexis-alberto-reyna-s%C3%A1nchez-6953102b4"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0969BD?style=for-the-badge" /></a>
 </p>
 <p align="center">
   <a href="https://www.credly.com/badges/a58ebe0a-da77-4ffe-8499-3d46b84b2059"><img src="assets/aws/ai-practitioner.png" width="92" alt="AWS Certified AI Practitioner" title="AWS Certified AI Practitioner" /></a>
   <a href="https://aws.amazon.com/certification/certified-cloud-practitioner/"><img src="assets/aws/cloud-practitioner.png" width="92" alt="AWS Certified Cloud Practitioner" title="AWS Certified Cloud Practitioner" /></a>
 </p>
-<p>I build AI agents in Python and write TypeScript tools that connect assistants to real data. My projects range from a virtual world on a Raspberry Pi to an LLM API that runs on cloud GPUs and accepts payments in Mexican pesos.</p>
+<p>I build AI agents in Python and the tools they use.</p>
+<p>
+  <strong>Agents</strong> · LangGraph and RAG in <a href="https://github.com/AlejoReyna/AIPenguins">AI Penguins</a>, tested with <a href="https://github.com/AlejoReyna/AIPenguins/blob/main/docs/bots-rag-eval.md">DeepEval</a><br>
+  <strong>MCP</strong> · <a href="https://github.com/AlejoReyna/siase-mcp">siase-mcp</a>, <a href="https://github.com/AlejoReyna/CARDS402">Cards 402</a> and <a href="https://github.com/AlejoReyna/ArtisanalBrew">ArtisanalBrew</a><br>
+  <strong>Cloud</strong> · AWS Lightsail, Lambda and CDK, GPUs on Cloud Run<br>
+  <strong>Bare metal</strong> · I deploy <a href="https://github.com/AlejoReyna/AIPenguins">AI Penguins</a> and <a href="https://github.com/AlejoReyna/ArtisanalBrew">ArtisanalBrew</a> on a Pi 5
+</p>
+
 <p align="center">
-<a href="#how-i-build-and-evaluate-ai-agents"><img src="assets/apps/ai-projects.svg" width="110" alt="AI Projects" title="AI Penguins: LangGraph agents, RAG and LLM evals" /></a>
-<a href="https://www.clabe402.xyz/"><img src="assets/apps/clabe402.svg" width="110" alt="Clabe402" title="Clabe402: an LLM API on cloud GPUs, paid in Mexican pesos" /></a>
-<a href="https://www.cards402.xyz/"><img src="assets/apps/cards402.svg" width="110" alt="Cards 402" title="Cards 402: Shopify gift cards issued in batches, with an MCP server" /></a>
+<a href="https://github.com/AlejoReyna/AIPenguins"><img src="assets/apps/ai-projects.svg" width="100" alt="AI Projects" title="AI Penguins: LangGraph agents, RAG and LLM evals" /></a>
+<a href="https://www.clabe402.xyz/"><img src="assets/apps/clabe402.svg" width="100" alt="Clabe402" title="Clabe402: an LLM API on cloud GPUs, paid in Mexican pesos" /></a>
+<a href="https://www.cards402.xyz/"><img src="assets/apps/cards402.svg" width="100" alt="Cards 402" title="Cards 402: Shopify gift cards issued in batches, with an MCP server" /></a>
+<br />
+<a href="https://cafe.alexisrs.dev/"><img src="assets/apps/artisanalbrew.svg" width="100" alt="ArtisanalBrew" title="ArtisanalBrew: an MCP server where AI agents buy coffee with x402" /></a>
+<a href="https://github.com/AlejoReyna/pkmn-but-in-your-browser"><img src="assets/apps/pkmn-browser.svg" width="100" alt="pkmn browser" title="pkmn-but-in-your-browser: a handheld-style UI with rooms you can play in the browser" /></a>
+<a href="https://github.com/AlejoReyna/siaseButWithMods"><img src="assets/apps/oh-my-siase.svg" width="100" alt="Oh My SIASE!" title="Oh My SIASE!: a browser extension that redesigns UANL’s SIASE portal" /></a>
 </p>
 
 <br clear="left" />
 
-## How I build and evaluate AI agents
 
-- **Agents and RAG** · In [AI Penguins](https://github.com/AlejoReyna/AIPenguins), I use LangGraph to decide when a character needs to look something up. If a player asks the barista what’s on the menu, [a LangChain retriever](https://github.com/AlejoReyna/AIPenguins/blob/main/docs/bots-rag.md) uses local multilingual embeddings to find the relevant passage before the LLM replies.
-- **LLM evals** · I built a [Python evaluation suite](https://github.com/AlejoReyna/AIPenguins/blob/main/evals/deepeval_rag.py) with DeepEval and G-Eval to test retrieval and answer quality separately. In one of [56 synthetic cases in Spanish](https://github.com/AlejoReyna/AIPenguins/blob/main/docs/bots-rag-eval.md), the barista quoted 30 coins for a free cappuccino when the right context never reached the model.
-- **MCP servers** · I’ve built three with the official MCP SDKs. [siase-mcp](https://github.com/AlejoReyna/siase-mcp) ([TypeScript](https://github.com/AlejoReyna/siase-mcp/blob/main/src/server.ts)) gives assistants read-only access to schedules and grades through the [Oh My SIASE!](https://github.com/AlejoReyna/siaseButWithMods) browser extension, so UANL students can ask when their next class starts. In [Cards 402](https://github.com/AlejoReyna/CARDS402) (Python), Claude or ChatGPT can design a gift card, check its contrast, quote a batch and charge it with CoDi. In [ArtisanalBrew](https://github.com/AlejoReyna/ArtisanalBrew) (TypeScript), AI agents search a coffee catalog and pay for tools with x402 and test USDC.
+## Experience
 
-## Cloud infrastructure and payments
+**Full-Stack Software Engineer · [Inverater](https://www.inverater.com/)** · Monterrey, Mexico · Oct 2024 – Sep 2026
 
-- **[Clabe402](https://github.com/AlejoReyna/CLABE402)** · I run the web app and API on AWS Lightsail and serve Gemma on an on-demand GPU in Google Cloud Run. Users top up with CoDi and use the [web chat](https://www.clabe402.xyz/chat/) or connect a coding assistant to the [OpenAI-compatible API](https://docs.clabe402.xyz/).
-- **[Cards 402](https://github.com/AlejoReyna/CARDS402)** · I use AWS CDK to define the infrastructure for issuing Shopify gift cards in batches. Lambda verifies signed payment notifications and DynamoDB tracks each batch so a retry won’t issue the same cards twice.
-- **[Inverater](https://www.inverater.com/)** · I built payment flows for Stripe and SPEI bank transfers, helped migrate services from Rails to Go, and cut monthly hosting costs by **57.5%** when I moved the platform from AWS to a VPS.
+Inverater lets a SOFIPO (a regulated Mexican savings institution) raise funds online. I started on the frontend and grew into full-stack and DevOps work, helping two other developers take an MVP inherited from an external team to production.
+
+- **Payments** · Built deposits through SPEI bank transfers and Stripe card payments, plus referral purchase links paid by Stripe or by transfer to an STP CLABE account. Migrated the checkout and deposit flows to the STP REST API.
+- **Backend** · Moved complex Inverpay queries from Ruby into SQL Server stored procedures, which cut response times by more than **50%**. Took part in migrating the backend from Ruby on Rails to Go microservices and in linking Inverater users with Inverpay.
+- **Identity verification** · Integrated the Truora KYC API to verify users with an INE (Mexican national ID), a facial photo and proof of address.
+- **Infrastructure** · Managed NGINX with TLS, Docker and AWS. Moved the platform from AWS to a VPS, cutting monthly hosting costs by **57.5%**, and pointed the CI/CD pipeline at the new host.
+- **Compliance** · Prepared the system to apply for PCI DSS certification, following its guidelines.
 
 ## 🏆 Selected highlights
 
@@ -51,19 +62,35 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,cs,go,ruby,py,solidity" alt="TypeScript, C#, Go, Ruby, Python and Solidity" width="246" />
   <img src="https://skillicons.dev/icons?i=dotnet,rails,vue,react,nextjs,postgres" alt=".NET, Rails, Vue, React, Next.js and PostgreSQL" width="246" />
-  <img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,linux,githubactions" alt="AWS, Google Cloud, Docker, Kubernetes, Linux and GitHub Actions" width="246" />
+  <img src="https://skillicons.dev/icons?i=aws,gcp,azure" alt="AWS, Google Cloud and Azure" width="120" /><img src="assets/oracle-icon.svg" alt="Oracle Cloud" title="Oracle Cloud" width="36" hspace="6" /><img src="https://skillicons.dev/icons?i=vercel,docker,kubernetes,linux,githubactions" alt="Vercel, Docker, Kubernetes, Linux and GitHub Actions" width="204" />
 </p>
 
 ## GitHub activity
 
 <p align="center">
-  <img src="assets/activity.svg" alt="Daily GitHub contributions over the past 30 days, with the busiest day in green" width="100%" />
+  <a href="https://raw.githubusercontent.com/AlejoReyna/alejoreyna/activity/activity.svg">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlejoReyna/alejoreyna/activity/activity-dark.svg" />
+      <img src="https://raw.githubusercontent.com/AlejoReyna/alejoreyna/activity/activity-light.svg" alt="GitHub contribution graph for AlejoReyna over the last year, with the last 30 days, languages and where public commits went" width="100%" />
+    </picture>
+  </a>
 </p>
 
-## Get in touch
+## 🤝 Connect with me
 
-I’d love to compare notes on evaluating LLMs, building tools for agents or running AI workloads on a budget. You can reach me on [LinkedIn](https://www.linkedin.com/in/alexis-alberto-reyna-s%C3%A1nchez-6953102b4) or explore more of my work at [alexisrs.dev](https://alexisrs.dev).
+I’d love to compare notes on evaluating LLMs, building tools for agents or running AI workloads on a budget. You can also explore more of my work at [alexisrs.dev](https://alexisrs.dev).
 
-*También me puedes escribir en español.*
+<p align="center">
+  <a href="https://x.com/MapachesAlexis"><img alt="X: @MapachesAlexis" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/alexis-alberto-reyna-s%C3%A1nchez-6953102b4"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" /></a>
+</p>
+
+### 📧 Direct contact
+
+<p>
+  <a href="mailto:alexis.rs@proton.me"><img alt="Email: alexis.rs@proton.me" src="https://img.shields.io/badge/Email-alexis.rs%40proton.me-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" /></a>
+</p>
+
+*También me puedes escribir en español, mi lengua materna.*
 
 <sub>Illustration by <a href="https://x.com/jayivee">@jayivee</a>.</sub>

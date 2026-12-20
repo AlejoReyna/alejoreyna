@@ -1,0 +1,29 @@
+name: Activity graph
+
+on:
+  schedule:
+    - cron: "23 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/activity-graph.yml
+      - .github/actions/activity-graph/**
+
+permissions:
+  contents: write
+
+jobs:
+  graph:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # Vendored from JulioMCruz/org-activity-graph v1, grouped by repository
+      - uses: ./.github/actions/activity-graph
+        with:
+          publish: true
+          palette: seasonal
+          animate: true
+          effects: true
+          insights: true
+          timezone: America/Monterrey

@@ -62,4 +62,32 @@ inner = re.sub(r'^\s*<svg[^>]*>|</svg>\s*$', '', logo.strip())
 lw = S * .8; lh = lw * 104.2 / 157.4
 icon('cards402', 'Cards 402', f'''    <rect x="{X}" y="{Y}" width="{S}" height="{S}" fill="#ffffff"/>
     <g transform="translate({cx - lw/2:.2f} {cy - lh/2:.2f}) scale({lw/157.4:.5f})">{inner}</g>''', delay=-6)
+# ArtisanalBrew: its favicon cup on a coffee-brown background.
+icon('artisanalbrew', 'ArtisanalBrew', f"""    <linearGradient id="g" x2="0" y2="1"><stop stop-color="#a0673d"/><stop offset="1" stop-color="#5a3520"/></linearGradient>
+    <rect x="{X}" y="{Y}" width="{S}" height="{S}" fill="url(#g)"/>
+    <image x="{X + S*.12:.1f}" y="{Y + S*.14:.1f}" width="{S*.76:.1f}" height="{S*.76:.1f}" xlink:href="{data('artisanalbrew.png', 'image/png')}"/>""", delay=-2.2)
+
+# pkmn-but-in-your-browser: a generic handheld console (no game artwork).
+icon('pkmn-browser', 'pkmn browser', f"""    <linearGradient id="g" x2="0" y2="1"><stop stop-color="#ffd84d"/><stop offset="1" stop-color="#f5a623"/></linearGradient>
+    <rect x="{X}" y="{Y}" width="{S}" height="{S}" fill="url(#g)"/>
+    <g transform="translate({cx} {cy + 2})">
+      <rect x="-27" y="-40" width="54" height="80" rx="7" fill="#d9d9de" stroke="#8d8d96" stroke-width="1.5"/>
+      <rect x="-20" y="-33" width="40" height="33" rx="3" fill="#4b4f63"/>
+      <rect x="-15" y="-28" width="30" height="23" fill="#9bbc0f"/>
+      <g fill="#306230"><rect x="-11" y="-14" width="6" height="6"/><rect x="-5" y="-20" width="6" height="12"/><rect x="1" y="-17" width="6" height="9"/><rect x="7" y="-24" width="4" height="16"/></g>
+      <path d="M-18 14h5v-5h4v5h5v4h-5v5h-4v-5h-5z" fill="#3a3a44"/>
+      <circle cx="10" cy="20" r="4.2" fill="#b0306a"/><circle cx="19" cy="13" r="4.2" fill="#b0306a"/>
+      <rect x="-8" y="30" width="7" height="2.5" rx="1.2" fill="#8d8d96"/><rect x="2" y="30" width="7" height="2.5" rx="1.2" fill="#8d8d96"/>
+    </g>""", delay=-4.6)
+
+# Oh My SIASE!: a graduation cap for the UANL student portal.
+icon('oh-my-siase', 'Oh My SIASE!', f"""    <linearGradient id="g" x2="0" y2="1"><stop stop-color="#1e4fd6"/><stop offset="1" stop-color="#0b2a7a"/></linearGradient>
+    <rect x="{X}" y="{Y}" width="{S}" height="{S}" fill="url(#g)"/>
+    <g transform="translate({cx} {cy - 4})" fill="#ffc72c">
+      <path d="M0-22 38-6 0 10-38-6Z"/>
+      <path d="M-22 2V16C-22 24 22 24 22 16V2L0 12Z" fill="#ffd95e"/>
+      <path d="M30-3V18" stroke="#ffc72c" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="30" cy="21" r="4"/>
+    </g>
+    <text x="{cx}" y="{Y + S - 14}" text-anchor="middle" style="font-size:13px;font-weight:800;fill:#fff;letter-spacing:.5px">SIASE!</text>""", delay=-5.4)
 print('ok')
