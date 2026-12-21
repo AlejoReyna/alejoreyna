@@ -23,7 +23,7 @@
   <strong>Agents</strong> · LangGraph and RAG in <a href="https://github.com/AlejoReyna/AIPenguins">AI Penguins</a>, tested with <a href="https://github.com/AlejoReyna/AIPenguins/blob/main/docs/bots-rag-eval.md">DeepEval</a><br>
   <strong>MCP</strong> · <a href="https://github.com/AlejoReyna/siase-mcp">siase-mcp</a>, <a href="https://github.com/AlejoReyna/CARDS402">Cards 402</a> and <a href="https://github.com/AlejoReyna/ArtisanalBrew">ArtisanalBrew</a><br>
   <strong>Cloud</strong> · AWS Lightsail, Lambda and CDK, GPUs on Cloud Run<br>
-  <strong>Bare metal</strong> · I deploy <a href="https://github.com/AlejoReyna/AIPenguins">AI Penguins</a> and <a href="https://github.com/AlejoReyna/ArtisanalBrew">ArtisanalBrew</a> on a Pi 5
+  <strong>Bare metal</strong> · I deployed <a href="https://github.com/AlejoReyna/AIPenguins">AI Penguins</a> and <a href="https://github.com/AlejoReyna/ArtisanalBrew">ArtisanalBrew</a> on a Pi 5
 </p>
 
 <p align="center">
