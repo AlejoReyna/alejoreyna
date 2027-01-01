@@ -8,7 +8,7 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.svg" /><img src="assets/name-light.svg" width="300" alt="Alexis Reyna" /></picture></p>
 <p align="center">
-  <strong>Full-stack developer · LLMs, RAG, evals and cloud infrastructure</strong><br>
+  <strong>AI Engineer · LLM agents, RAG and evals</strong><br>
   Monterrey, Mexico
 </p>
 <p align="center">
@@ -18,9 +18,11 @@
   <a href="https://www.credly.com/badges/a58ebe0a-da77-4ffe-8499-3d46b84b2059"><img src="assets/aws/ai-practitioner.png" width="92" alt="AWS Certified AI Practitioner" title="AWS Certified AI Practitioner" /></a>
   <a href="https://aws.amazon.com/certification/certified-cloud-practitioner/"><img src="assets/aws/cloud-practitioner.png" width="92" alt="AWS Certified Cloud Practitioner" title="AWS Certified Cloud Practitioner" /></a>
 </p>
-<p>I build AI agents in Python and the tools they use.</p>
+<p>I build LLM agents in Python and measure when they make things up.</p>
 <p>
-  <strong>Agents</strong> · LangGraph and RAG in <a href="https://github.com/AlejoReyna/AIPenguins">AI Penguins</a>, tested with <a href="https://github.com/AlejoReyna/AIPenguins/blob/main/docs/bots-rag-eval.md">DeepEval</a><br>
+  <strong>Agents</strong> · LangGraph and RAG in <a href="https://github.com/AlejoReyna/AIPenguins">AI Penguins</a><br>
+  <strong>Evals</strong> · Made-up answers fell from 19 to 1 on <a href="https://github.com/AlejoReyna/AIPenguins/blob/main/docs/bots-rag-eval.md#antes-y-despu%C3%A9s-22-de-diciembre-de-2026">39 test questions</a>, and from 5 to 2 on 15 new ones<br>
+  <strong>Inference</strong> · Gemma 4 26B on vLLM in <a href="https://github.com/AlejoReyna/CLABE402">Clabe402</a>, prepaid in pesos<br>
   <strong>MCP</strong> · <a href="https://github.com/AlejoReyna/siase-mcp">siase-mcp</a>, <a href="https://github.com/AlejoReyna/CARDS402">Cards 402</a> and <a href="https://github.com/AlejoReyna/ArtisanalBrew">ArtisanalBrew</a><br>
   <strong>Cloud</strong> · AWS Lightsail, Lambda and CDK, GPUs on Cloud Run<br>
   <strong>Bare metal</strong> · I deployed <a href="https://github.com/AlejoReyna/AIPenguins">AI Penguins</a> and <a href="https://github.com/AlejoReyna/ArtisanalBrew">ArtisanalBrew</a> on a Pi 5
@@ -41,9 +43,9 @@
 
 ## Experience
 
-**Full-Stack Software Engineer · [Inverater](https://www.inverater.com/)** · Monterrey, Mexico · Oct 2024 – Sep 2026
+**Full-Stack Software Engineer · Inverater** · Monterrey, Mexico · Oct 2024 – Sep 2026
 
-Inverater lets a SOFIPO (a regulated Mexican savings institution) raise funds online. I started on the frontend and grew into full-stack and DevOps work, helping two other developers take an MVP inherited from an external team to production.
+Inverater let a SOFIPO (a regulated Mexican savings institution) raise funds online. I started on the frontend and grew into full-stack and DevOps work, helping two other developers take an MVP inherited from an external team to production.
 
 - **Payments** · Built deposits through SPEI bank transfers and Stripe card payments, plus referral purchase links paid by Stripe or by transfer to an STP CLABE account. Migrated the checkout and deposit flows to the STP REST API.
 - **Backend** · Moved complex Inverpay queries from Ruby into SQL Server stored procedures, which cut response times by more than **50%**. Took part in migrating the backend from Ruby on Rails to Go microservices and in linking Inverater users with Inverpay.
@@ -60,7 +62,7 @@ Inverater lets a SOFIPO (a regulated Mexican savings institution) raise funds on
 ## Languages and tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,cs,go,ruby,py,solidity" alt="TypeScript, C#, Go, Ruby, Python and Solidity" width="246" />
+  <img src="https://skillicons.dev/icons?i=py,ts,go,cs,ruby,solidity" alt="Python, TypeScript, Go, C#, Ruby and Solidity" width="246" />
   <img src="https://skillicons.dev/icons?i=dotnet,rails,vue,react,nextjs,postgres" alt=".NET, Rails, Vue, React, Next.js and PostgreSQL" width="246" />
   <img src="https://skillicons.dev/icons?i=aws,gcp,azure" alt="AWS, Google Cloud and Azure" width="120" /><img src="assets/oracle-icon.svg" alt="Oracle Cloud" title="Oracle Cloud" width="36" hspace="6" /><img src="https://skillicons.dev/icons?i=vercel,docker,kubernetes,linux,githubactions" alt="Vercel, Docker, Kubernetes, Linux and GitHub Actions" width="204" />
 </p>
